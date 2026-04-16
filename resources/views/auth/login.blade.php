@@ -126,7 +126,7 @@
 <body>
 
 <div class="login-container">
-    <div class="login-title">Masuk ke LaporMas</div>
+    <div class="login-title">Masuk ke ApriArga</div>
     <div class="login-sub">Silakan login untuk melanjutkan pengaduan</div>
 
     {{-- ERROR --}}

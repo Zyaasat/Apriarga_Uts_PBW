@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daftar – LaporMas</title>
+    <title>Daftar – ApriArga</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -126,7 +126,7 @@
 <body>
 
 <div class="register-container">
-    <div class="register-title">Buat Akun LaporMas</div>
+    <div class="register-title">Buat Akun ApriArga</div>
     <div class="register-sub">Daftar untuk mulai mengirim pengaduan</div>
 
     {{-- ERROR --}}

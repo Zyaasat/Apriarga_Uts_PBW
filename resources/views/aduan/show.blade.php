@@ -136,7 +136,7 @@
 
 <!-- NAVBAR -->
 <nav>
-    <a href="/" class="nav-logo">LaporMas</a>
+    <a href="/" class="nav-logo">ApriArga</a>
 
     <div class="nav-links">
         <a href="/">Beranda</a>
